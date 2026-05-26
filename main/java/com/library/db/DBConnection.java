@@ -3,6 +3,8 @@ package com.library.db;
 import java.sql.Connection;
 import java.sql.DriverManager;
 
+
+// database connection
 public class DBConnection
 {
     public static Connection getConnection(String dbName)
