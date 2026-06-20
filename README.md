@@ -117,9 +117,6 @@ Installation
    - Place the WAR file in Tomcat's webapps directory
    - Start the Tomcat server
 
-5. Access the Application
-   http://localhost:8080/oops_hackathon/
-
 USAGE
 
 Student Workflow
@@ -175,11 +172,10 @@ LICENSE
 This project was created as part of an academic hackathon. Please refer to any licensing agreements established by SDMCET.
 
 CONTRIBUTORS
-
-Developer: YASH-DILIP-SANKLECHA
+YASH-DILIP-SANKLECHA
+Madansingh7
 
 SUPPORT & QUESTIONS
-
 For issues, questions, or suggestions regarding this project, please open an issue on the GitHub repository.
 
 EDUCATIONAL PURPOSE
